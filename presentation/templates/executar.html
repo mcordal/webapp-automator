@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}Executar Fluxo - WebApp Automator{% endblock %}
+
+{% block content %}
+<div class="execucao-container">
+    <h2>▶️ Executar Fluxo</h2>
+    
+    <div class="form-group">
+        <label>Selecione um Fluxo *</label>
+        <select id="seletor-fluxo" required>
+            <option value="">Carregando...</option>
+        </select>
+    </div>
+    
+    <div id="detalhes-fluxo" style="display: none;">
+        <h3>Detalhes do Fluxo</h3>
+        <div id="info-fluxo"></div>
+        
+        <h3>Valores de Entrada</h3>
+        <div id="campos-valores"></div>
+        
+        <div class="form-group">
+            <label>
+                <input type="checkbox" id="headless" checked>
+                Executar em modo headless (sem abrir navegador)
+            </label>
+        </div>
+        
+        <button type="button" class="btn btn-primary" onclick="executarFluxo()">
+            Executar Fluxo
+        </button>
+        
+        <button type="button" class="btn btn-success" onclick="mostrarModoLote()">
+            Executar em Lote
+        </button>
+    </div>
+    
+    <div id="resultado"></div>
+</div>
+
+<div id="modo-lote" style="display: none;">
+    <h3>Executar em Lote</h3>
+    <div class="alert alert-info">
+        Adicione múltiplos conjuntos de valores. Cada linha será executada separadamente.
+    </div>
+    <div id="lote-valores"></div>
+    <button type="button" class="btn btn-success" onclick="adicionarLinhaLote()">
+        + Adicionar Linha
+    </button>
+    <button type="button" class="btn btn-primary" onclick="executarLote()">
+        Executar Lote
+    </button>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/executor.js') }}"></script>
+{% endblock %}
+

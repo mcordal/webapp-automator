@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Relatórios - WebApp Automator{% endblock %}
+
+{% block content %}
+<div class="relatorios-container">
+    <h2>📊 Relatórios e Histórico</h2>
+    
+    <div class="tabs">
+        <button class="tab-btn active" onclick="mostrarTab('fluxos')">Fluxos</button>
+        <button class="tab-btn" onclick="mostrarTab('transacoes')">Transações</button>
+    </div>
+    
+    <div id="tab-fluxos" class="tab-content active">
+        <h3>Fluxos Cadastrados</h3>
+        <div id="lista-fluxos-completa"></div>
+    </div>
+    
+    <div id="tab-transacoes" class="tab-content">
+        <h3>Histórico de Execuções</h3>
+        <div id="lista-transacoes"></div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/relatorios.js') }}"></script>
+{% endblock %}
+

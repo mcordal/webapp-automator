@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <h2>Sistema de Mapeamento e Automação de WebApps</h2>
+    <p class="subtitle">Grave fluxos uma vez, execute milhares de vezes</p>
+</div>
+
+<div class="cards">
+    <div class="card">
+        <div class="card-icon">📝</div>
+        <h3>Gravar Fluxo</h3>
+        <p>Capture suas interações em um webapp e transforme em fluxo reutilizável</p>
+        <a href="/gravar" class="btn btn-primary">Começar Gravação</a>
+    </div>
+    
+    <div class="card">
+        <div class="card-icon">▶️</div>
+        <h3>Executar Fluxo</h3>
+        <p>Execute fluxos existentes com dados diferentes, uma ou milhares de vezes</p>
+        <a href="/executar" class="btn btn-primary">Executar</a>
+    </div>
+    
+    <div class="card">
+        <div class="card-icon">📊</div>
+        <h3>Relatórios</h3>
+        <p>Visualize histórico de execuções, estatísticas e resultados</p>
+        <a href="/relatorios" class="btn btn-primary">Ver Relatórios</a>
+    </div>
+</div>
+
+<div class="fluxos-recentes">
+    <h3>Fluxos Cadastrados</h3>
+    <div id="lista-fluxos"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}
+

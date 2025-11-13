@@ -1,0 +1,272 @@
+{
+  "teste-api": {
+    "identificador": "teste-api",
+    "nome": "Teste API",
+    "descricao": "Fluxo de teste via API",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir Google",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-teste": {
+    "identificador": "fluxo-teste",
+    "nome": "Fluxo Teste",
+    "descricao": "Descrição teste",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-detalhes": {
+    "identificador": "fluxo-detalhes",
+    "nome": "Fluxo Detalhes",
+    "descricao": "Fluxo para obter detalhes",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-duplicado": {
+    "identificador": "fluxo-duplicado",
+    "nome": "Fluxo Duplicado",
+    "descricao": "Teste duplicado",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "teste-api-1763066788": {
+    "identificador": "teste-api-1763066788",
+    "nome": "Teste API 1763066788",
+    "descricao": "Fluxo de teste via API",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir Google",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "teste-api-1763066857": {
+    "identificador": "teste-api-1763066857",
+    "nome": "Teste API 1763066857",
+    "descricao": "Fluxo de teste via API",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir Google",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-detalhes-1763066857": {
+    "identificador": "fluxo-detalhes-1763066857",
+    "nome": "Fluxo Detalhes 1763066857",
+    "descricao": "Fluxo para obter detalhes",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "teste-api-1763066870": {
+    "identificador": "teste-api-1763066870",
+    "nome": "Teste API 1763066870",
+    "descricao": "Fluxo de teste via API",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir Google",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-detalhes-1763066870": {
+    "identificador": "fluxo-detalhes-1763066870",
+    "nome": "Fluxo Detalhes 1763066870",
+    "descricao": "Fluxo para obter detalhes",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "teste-api-1763066906": {
+    "identificador": "teste-api-1763066906",
+    "nome": "Teste API 1763066906",
+    "descricao": "Fluxo de teste via API",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir Google",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-detalhes-1763066906": {
+    "identificador": "fluxo-detalhes-1763066906",
+    "nome": "Fluxo Detalhes 1763066906",
+    "descricao": "Fluxo para obter detalhes",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "teste-api-1763067614": {
+    "identificador": "teste-api-1763067614",
+    "nome": "Teste API 1763067614",
+    "descricao": "Fluxo de teste via API",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir Google",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-detalhes-1763067614": {
+    "identificador": "fluxo-detalhes-1763067614",
+    "nome": "Fluxo Detalhes 1763067614",
+    "descricao": "Fluxo para obter detalhes",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "teste-api-1763068183": {
+    "identificador": "teste-api-1763068183",
+    "nome": "Teste API 1763068183",
+    "descricao": "Fluxo de teste via API",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir Google",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  },
+  "fluxo-detalhes-1763068183": {
+    "identificador": "fluxo-detalhes-1763068183",
+    "nome": "Fluxo Detalhes 1763068183",
+    "descricao": "Fluxo para obter detalhes",
+    "url_inicial": "https://google.com",
+    "acoes": [
+      {
+        "ordem": 1,
+        "tipo": "navegacao",
+        "seletor": "body",
+        "descricao": "Abrir",
+        "url": "https://google.com",
+        "metadados": {
+          "url": "https://google.com"
+        }
+      }
+    ]
+  }
+}
